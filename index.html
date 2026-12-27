@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Gaadi 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="v"></div><div id="hud"><b id="spd">0</b> km/h<div id="st">Engine band</div></div><div class="g" id="top"><button id="go">Start</button><button id="view">Andar</button><button id="menu">Aur</button></div><div class="g" id="side"><button data-k="dr">Gate R</button><button data-k="pa">Gate L</button><button id="head">Light off</button><button data-k="ac">AC</button></div><div class="g" id="more"><button data-k="hood">Bonnet</button><button data-k="boot">Dikki</button><button data-k="cabin">Andar light</button><button data-k="wipe">Wiper</button><button id="ind">Indi off</button><button id="cold">Temp −</button><button id="warm">Temp +</button><button id="fan">Fan 2</button><button id="paint">Rang</button><button id="grade">Look studio</button><button id="hd">HD</button></div><div class="g" id="drive"><button id="horn">Horn</button><button id="rev">Peeche</button><button id="brake">Brake</button><button id="gas">Race</button></div><div id="joy"><div id="knob"></div></div>
+<script>onerror=m=>{document.getElementById('st').textContent='Error: '+m}</script>
+<script src="lib-three.js"></script>
+<script src="lib-reflector.js"></script>
+<script src="lib-gltf.js"></script>
+<script src="core.js"></script>
+<script src="car-body.js"></script>
+<script src="car-bonnet-dikki.js"></script>
+<script src="car-engine.js"></script>
+<script src="car-doors.js"></script>
+<script src="car-wheels.js"></script>
+<script src="car-interior.js"></script>
+<script src="car-seats.js"></script>
+<script src="car-dashboard.js"></script>
+<script src="studio.js"></script>
+<script src="lights-floor.js"></script>
+<script src="sound.js"></script>
+<script src="controls.js"></script>
+<script src="camera.js"></script>
+<script src="main.js"></script>
+<script src="garage.js"></script>
+</body>
+</html>

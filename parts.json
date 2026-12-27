@@ -1,0 +1,79 @@
+{
+ "paint": [
+  {
+   "name": "Neela",
+   "color": "#0b55a8"
+  },
+  {
+   "name": "Laal",
+   "color": "#b3121f"
+  },
+  {
+   "name": "Safed",
+   "color": "#e9edf0"
+  },
+  {
+   "name": "Kaala",
+   "color": "#15171a"
+  }
+ ],
+ "wheels": [
+  {
+   "name": "Sport",
+   "spokes": 5,
+   "color1": "#b8bec4",
+   "color2": "#555c66"
+  },
+  {
+   "name": "Gold",
+   "spokes": 7,
+   "color1": "#d4a937",
+   "color2": "#6b5418"
+  },
+  {
+   "name": "Black",
+   "spokes": 3,
+   "color1": "#222222",
+   "color2": "#111111"
+  }
+ ],
+ "wing": [
+  {
+   "name": "Wing on",
+   "show": true
+  },
+  {
+   "name": "Wing off",
+   "show": false
+  }
+ ],
+ "neon": [
+  {
+   "name": "Neon blue",
+   "color": "#52e5ff"
+  },
+  {
+   "name": "Neon hara",
+   "color": "#52ff8a"
+  },
+  {
+   "name": "Neon pink",
+   "color": "#ff52c8"
+  }
+ ],
+ "headlight": [
+  {
+   "name": "Light safed",
+   "color": "#fff2d0"
+  },
+  {
+   "name": "Light neeli",
+   "color": "#9fd0ff"
+  }
+ ],
+ "model": [
+  {
+   "name": "Car: default"
+  }
+ ]
+}
